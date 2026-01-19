@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Services | WanderSphere Tours</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #f8f9fa;
+            color: #333;
+        }
+
+        /* NAVBAR */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 18px 8%;
+            background:black;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            
+        }
+
+        header h1 {
+            color: #ffcc00;
+            font-size: 24px;
+        }
+
+        nav a {
+            color: #fff;
+            margin-left: 22px;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #ffcc00;
+        }
+
+        
+        .services-banner {
+            height: 60vh;
+            background-image:url(finalimg.jpeg);
+            background-size: cover;       
+      background-repeat: no-repeat; 
+      background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            margin-top: 70px;
+        }
+
+        .services-banner h2 {
+            color: #fff;
+            font-size: 48px;
+        }
+
+        
+        section {
+            padding: 80px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .section-title p {
+            color: #666;
+        }
+
+        
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: #fff;
+            padding: 35px 25px;
+            border-radius: 18px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            transition: 0.4s;
+        }
+
+       .service-card:hover {
+            transform: translateY(-12px);
+        }
+
+        .service-card i {
+            font-size: 40px;
+            color: #ff9900;
+            margin-bottom: 20px;
+        }
+
+        .service-card h3 {
+            margin-bottom: 15px;
+        }
+
+        .service-card p {
+            font-size: 15px;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        
+        .booknow-div {
+            background: #ffcc00;
+            text-align: center;
+            padding: 60px 20px;
+            border-radius: 20px;
+        }
+
+        .booknow-div h2 {
+            margin-bottom: 15px;
+        }
+
+        .booknow-div button {
+            padding: 14px 35px;
+            border: none;
+            background: #111;
+            color: #fff;
+            font-size: 16px;
+            border-radius: 30px;
+            cursor: pointer;
+        }
+
+        .booknow-div button:hover {
+            background: #333;
+        }
+
+        
+        footer {
+            background: #111;
+            color: #ccc;
+            padding: 40px 8% 20px;
+            margin-top: 60px;
+        }
+
+        footer h3 {
+            color: #ffcc00;
+            margin-bottom: 15px;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            border-top: 1px solid #333;
+            padding-top: 15px;
+            font-size: 14px;
+        }
+
+    </style>
+</head>
+<body>
+
+
+<header>
+    <h1>WanderSphere</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="checkout.html">Checkout</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+</header>
+
+
+<div class="services-banner">
+    <h2>Our Services</h2>
+</div>
+
+
+<section>
+    <div class="section-title">
+        <h2>What We Offer</h2>
+        <p>Premium travel services for unforgettable journeys</p>
+    </div>
+
+    <div class="services">
+        <div class="service-card">
+            <i>🌍</i>
+            <h3>Guided Tours</h3>
+            <p>Expert-led tours with deep cultural insights and local experiences.</p>
+        </div>
+
+        <div class="service-card">
+            <i>🏨</i>
+            <h3>Hotel Booking</h3>
+            <p>Comfortable and affordable accommodations at top destinations.</p>
+        </div>
+
+        <div class="service-card">
+            <i>🚗</i>
+            <h3>Transportation</h3>
+            <p>Safe and reliable transportation throughout your journey.</p>
+        </div>
+
+        <div class="service-card">
+            <i>🗺️</i>
+            <h3>Custom Packages</h3>
+            <p>Personalized travel plans designed according to your preferences.</p>
+        </div>
+
+        <div class="service-card">
+            <i>⛰️</i>
+            <h3>Adventure Tours</h3>
+            <p>Thrilling adventures including trekking, hiking, and exploration.</p>
+        </div>
+
+        <div class="service-card">
+            <i>📞</i>
+            <h3>24/7 Support</h3>
+            <p>Dedicated customer support throughout your entire trip.</p>
+        </div>
+    </div>
+</section>
+
+
+<section>
+    <div class="booknow-div">
+        <h2>Ready to Start Your Journey?</h2>
+        <p>Book your tour with WanderSphere today.</p><br>
+        <button onclick="location.href='checkout.html'">Book Now</button>
+    </div>
+</section>
+
+
+<footer>
+    <h3>WanderSphere Tours</h3>
+    <p>Your trusted partner for memorable travel experiences.</p>
+
+    <div class="footer-bottom">
+        © 2026 WanderSphere Tours. All Rights Reserved.
+    </div>
+</footer>
+
+</body>
+</html>

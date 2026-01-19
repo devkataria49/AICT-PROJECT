@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Destinations | WanderSphere Tours</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #f8f9fa;
+            color: #333;
+        }
+
+        
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 18px 8%;
+            background:black;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            
+        }
+
+        header h1 {
+            color: #ffcc00;
+            font-size: 24px;
+        }
+
+        nav a {
+            color: #fff;
+            margin-left: 22px;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #ffcc00;
+        }
+
+        
+        .dest-banner {
+            height: 60vh;
+           background-image:url(finalimg.jpeg);
+            background-size: cover;       
+      background-repeat: no-repeat; 
+      background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            margin-top: 70px;
+        }
+
+        .dest-banner h2 {
+            color: #fff;
+            font-size: 48px;
+        }
+
+        
+        section {
+            padding: 80px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-size: 36px;
+        }
+
+        .section-title p {
+            color: #666;
+        }
+
+        
+        .filters {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .filters button {
+            padding: 10px 25px;
+            margin: 5px;
+            border: none;
+            border-radius: 30px;
+            background: #ddd;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .filters button.active,
+        .filters button:hover {
+            background: #ffcc00;
+        }
+
+        
+        .destinations {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+        }
+
+        .dest-card {
+            background: #fff;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            transition: 0.4s;
+        }
+
+        .dest-card:hover {
+            transform: translateY(-12px);
+        }
+
+        .dest-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .dest-content {
+            padding: 20px;
+        }
+
+        .dest-content h3 {
+            margin-bottom: 10px;
+        }
+
+        .dest-content p {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .dest-content span {
+            color: #ff9900;
+            font-weight: 600;
+        }
+
+
+        footer {
+            background: #111;
+            color: #ccc;
+            padding: 40px 8% 20px;
+            margin-top: 60px;
+        }
+
+        footer h3 {
+            color: #ffcc00;
+            margin-bottom: 15px;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            border-top: 1px solid #333;
+            padding-top: 15px;
+            font-size: 14px;
+        }
+
+    </style>
+</head>
+<body>
+
+
+<header>
+    <h1>WanderSphere</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="checkout.html">Checkout</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+</header>
+
+
+<div class="dest-banner">
+    <h2>Top Destinations</h2>
+</div>
+
+
+<section>
+    <div class="section-title">
+        <h2>Explore Our Destinations</h2>
+        <p>Choose your dream destination</p>
+    </div>
+
+ 
+    <div class="filters">
+        <button class="active" onclick="filterDest('all')">All</button>
+        <button onclick="filterDest('beach')">Beach</button>
+        <button onclick="filterDest('mountain')">Mountain</button>
+        <button onclick="filterDest('city')">City</button>
+    </div>
+
+    
+    <div class="destinations">
+
+        <div class="dest-card beach">
+            <img src="maldives.jpeg">
+            <div class="dest-content">
+                <h3>Maldives</h3>
+                <p>Relax on crystal-clear beaches and luxury resorts.</p>
+                <span>Beach</span>
+            </div>
+        </div>
+
+        <div class="dest-card city">
+            <img src="paris.jpeg">
+            <div class="dest-content">
+                <h3>Paris</h3>
+                <p>The city of love, culture, and iconic landmarks.</p>
+                <span>City</span>
+            </div>
+        </div>
+
+        <div class="dest-card mountain">
+            <img src="switzerland.jpeg">
+            <div class="dest-content">
+                <h3>Switzerland</h3>
+                <p>Snowy peaks, scenic trains, and alpine beauty.</p>
+                <span>Mountain</span>
+            </div>
+        </div>
+
+        <div class="dest-card beach">
+            <img src="bali.jpeg">
+            <div class="dest-content">
+                <h3>Bali</h3>
+                <p>Tropical paradise with rich culture and nature.</p>
+                <span>Beach</span>
+            </div>
+        </div>
+
+        <div class="dest-card mountain">
+            <img src="himaliyas.jpeg">
+            <div class="dest-content">
+                <h3>Himalayas</h3>
+                <p>Adventure, trekking, and breathtaking views.</p>
+                <span>Mountain</span>
+            </div>
+        </div>
+
+        <div class="dest-card city">
+            <img src="dubai.jpeg">
+            <div class="dest-content">
+                <h3>Dubai</h3>
+                <p>Luxury, desert adventures, and modern skyline.</p>
+                <span>City</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<footer>
+    <h3>WanderSphere Tours</h3>
+    <p>Explore the world with trusted tour experts.</p>
+
+    <div class="footer-bottom">
+        © 2026 WanderSphere Tours. All Rights Reserved.
+    </div>
+</footer>
+
+
+<script>
+    function filterDest(category) {
+        const cards = document.querySelectorAll('.dest-card');
+        const buttons = document.querySelectorAll('.filters button');
+
+        buttons.forEach(btn => btn.classList.remove('active'));
+        event.target.classList.add('active');
+
+        cards.forEach(card => {
+            if (category === 'all' || card.classList.contains(category)) {
+                card.style.display = "block";
+            } else {
+                card.style.display = "none";
+            }
+        });
+    }
+</script>
+
+</body>
+</html>

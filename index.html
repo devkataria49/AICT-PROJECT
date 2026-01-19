@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>WanderGuide Tours</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #f8f9fa;
+            color: #333;
+        }
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 18px 8%;
+            background:black;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            
+        }
+
+        header h1 {
+            color: #ffcc00;
+            font-size: 24px;
+        }
+
+        nav a {
+            color: #fff;
+            margin-left: 22px;
+            text-decoration: none;
+            font-size: 15px;
+            
+        }
+
+        nav a:hover {
+            color: #ffcc00;
+        }
+
+        .banner {
+            height: 100vh;
+            background-image:url(finalimg.jpeg);
+            background-size: cover;       
+      background-repeat: no-repeat; 
+      background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 0 10%;
+        }
+
+        .banner-content {
+            color: #FFFFFF;
+text-shadow: 20px 100px 100px black;
+            
+        }
+
+        .banner-content h2 {
+            font-size: 52px;
+            margin-bottom: 15px;
+            margin-top: 110px;
+        }
+
+        .banner-content p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        
+        section {
+        
+            padding: 30px 5%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .section-title h2 {
+            font-size: 36px;
+            margin-bottom: 7px;
+            margin-top: 0px;
+        }
+
+        .section-title p {
+            color: #666;
+        }
+
+        
+        .about {
+            max-width: 900px;
+            margin: auto;
+            text-align: center;
+            font-size: 17px;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        
+        .gallery {
+            margin-top: 0px;
+            margin-bottom: 0px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+            transition: 0.4s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        
+        .reviews {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .review-card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .review-card p {
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        .review-card h4 {
+            color: #ff9900;
+        }
+
+        
+        footer {
+            background: #111;
+            color: #ccc;
+            padding: 50px 8% 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        footer h3 {
+            color: #ffcc00;
+            margin-bottom: 15px;
+        }
+
+        footer p, footer a {
+            font-size: 14px;
+            color: #ccc;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: #ffcc00;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            border-top: 1px solid #333;
+            padding-top: 15px;
+            font-size: 14px;
+        }
+
+    </style>
+</head>
+<body>
+
+
+<header>
+    <h1>WanderSphere</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="checkout.html">Checkout</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+</header>
+
+
+<section class="banner">
+    <div class="banner-content">
+        <h2>Explore The World With Us</h2>
+        <p>Your trusted tour guide for unforgettable journeys, cultural experiences, and lifelong memories.</p>
+    </div>
+</section>
+
+
+<section>
+    <div class="section-title">
+        <h2>WanderSphere</h2>
+        <p>Who we are</p>
+    </div>
+    <div class="about">
+        WanderSphere Tours is a professional tour guide company dedicated to creating unforgettable travel
+        experiences. We provide expert guides, personalized tours, and carefully crafted travel packages
+        that let you explore the beauty of the world with comfort and confidence.
+    </div>
+</section>
+
+
+<section>
+    <div class="section-title">
+        <h2>Gallery</h2>
+        <p>Memories from our tours</p>
+    </div>
+
+    <div class="gallery">
+        <img src="gallery9.jpeg">
+        <img src="gallery2.jpeg">
+        <img src="gallery3.jpeg">
+        <img src="gallery4.jpeg">
+        <img src="gallery5.webp">
+        <img src="gallery6.webp">
+        <img src="gallery7.avif">
+        <img src="gallery8.jpeg">
+    </div>
+</section>
+
+
+<section>
+    <div class="section-title">
+        <h2>Tourist Reviews</h2>
+        <p>What our travelers say</p>
+    </div>
+
+    <div class="reviews">
+        <div class="review-card">
+            <p>"Amazing experience! The guides were friendly and very knowledgeable."</p>
+            <h4>- Emily R.</h4>
+        </div>
+        <div class="review-card">
+            <p>"Best tour company ever. Everything was perfectly organized."</p>
+            <h4>- Daniel K.</h4>
+        </div>
+        <div class="review-card">
+            <p>"A wonderful journey with beautiful destinations and great service."</p>
+            <h4>- Sophia M.</h4>
+        </div>
+    </div>
+</section>
+
+
+<footer>
+    <div class="footer-content">
+        <div>
+            <h3>WanderSphere</h3>
+            <p>Your trusted partner for world-class travel experiences.</p>
+        </div>
+        
+        <div>
+            <h3>Contact</h3>
+            <p>Email: info@WanderSphere.com</p>
+            <p>Phone: +91 98765 43210</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 WanderSphere Tours. All Rights Reserved.
+    </div>
+</footer>
+
+</body>
+</html>
